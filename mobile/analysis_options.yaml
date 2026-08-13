@@ -1,0 +1,11 @@
+# This file configures the analyzer to use the lint rule set from `package:flutter_lints`
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: false
+    avoid_print: false
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"

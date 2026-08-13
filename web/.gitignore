@@ -1,0 +1,11 @@
+.node
+.nuxt
+.output
+.nitro
+.cache
+dist
+data
+*.log
+.env
+.env.*
+!.env.example

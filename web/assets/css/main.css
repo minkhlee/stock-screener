@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand: #0b6e4f;
+  --color-brand-dark: #08553c;
+  --color-surface: #f4f7f5;
+  --color-ink: #12241c;
+  --color-muted: #5b6b63;
+  --color-grade-a: #1b9c5c;
+  --color-grade-b: #2f80ed;
+  --color-grade-c: #d4a017;
+  --color-grade-d: #eb5757;
+}
+
+html,
+body,
+#__nuxt {
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(11, 110, 79, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(47, 128, 237, 0.08), transparent 55%),
+    var(--color-surface);
+  color: var(--color-ink);
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-black/5 bg-white/90 shadow-sm backdrop-blur;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--color-brand)] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[var(--color-brand-dark)] disabled:opacity-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-black/10 bg-white px-4 py-2.5 text-sm font-medium transition hover:bg-black/5;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-black/10 bg-white px-3 py-2.5 text-sm outline-none ring-[var(--color-brand)] focus:ring-2;
+  }
+
+  .label {
+    @apply mb-1 block text-xs font-medium text-[var(--color-muted)];
+  }
+}
